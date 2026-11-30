@@ -1,6 +1,8 @@
-# New matches, 2026-11-25 16:29 UTC
+# New matches, 2026-11-30 15:54 UTC
 
-- **Razorpay** | Manager, Product Marketing | Bengaluru
-  https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4758202005
-- **Headout** | Senior Manager, Partner Marketing | Bengaluru
-  https://jobs.ashbyhq.com/headout/e69f6542-59ea-471c-92d1-e9cc66b57ee6
+- **Sarvam AI** | Product Marketing Manager (Health & Education) | Bengaluru
+  https://jobs.ashbyhq.com/sarvam/1226ba7f-50ec-4eb9-914e-dc034af52070
+- **Swiggy** | Content Lead | Bengaluru, KA, in
+  https://jobs.smartrecruiters.com/swiggy/6000000001616146
+- **Swiggy** | Content Executive  | Bengaluru, KA, in
+  https://jobs.smartrecruiters.com/swiggy/6000000001616123
