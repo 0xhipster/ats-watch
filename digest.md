@@ -1,6 +1,4 @@
-# New matches, 2026-12-02 03:13 UTC
+# New matches, 2026-12-03 02:48 UTC
 
-- **Headout** | Business Growth Manager | Bengaluru
-  https://jobs.ashbyhq.com/headout/e823abb3-0e92-4def-8a77-e96112a7ef0b
-- **Coinbase** | Marketing Insights Analyst, Growth Marketing | Remote - USA
-  https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913
+- **Composio** | Commerical Partnerships Lead | sf
+  https://jobs.ashbyhq.com/composio/4218e05e-ade9-4918-a0bb-2ad5a077ebff
