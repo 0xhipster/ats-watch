@@ -1,4 +1,6 @@
-# New matches, 2026-12-03 02:48 UTC
+# New matches, 2026-12-04 03:44 UTC
 
-- **Composio** | Commerical Partnerships Lead | sf
-  https://jobs.ashbyhq.com/composio/4218e05e-ade9-4918-a0bb-2ad5a077ebff
+- **Groww** | Associate - Influencer Marketing | Bengaluru-VTP, India
+  https://job-boards.eu.greenhouse.io/groww/jobs/5056757101
+- **Sarvam AI** | Partnership Manager, Samvaad Self-Serve | Bengaluru
+  https://jobs.ashbyhq.com/sarvam/69cbffb0-2148-4096-aca4-6158821a71ad
