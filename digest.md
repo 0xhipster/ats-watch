@@ -1,4 +1,4 @@
-# New matches, 2026-12-09 18:12 UTC
+# New matches, 2026-12-10 07:46 UTC
 
-- **CRED** | lending partnerships | bengaluru
-  https://jobs.lever.co/cred/8a9aaa64-fddd-4369-80f5-44f9bfd463ed
+- **Composio** | X Launch and Creator Lead | Remote (US: PST or EST)
+  https://jobs.ashbyhq.com/composio/2567682f-fb50-444e-9f7f-60c387caa1f3
