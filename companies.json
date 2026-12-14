@@ -217,9 +217,9 @@
     "name": "Simplismart",
     "domain": "simplismart.ai",
     "sector": "ai",
-    "ats": null,
-    "slug": null,
-    "method": "unresolved"
+    "ats": "unsupported:keka",
+    "slug": "simplismarttech",
+    "method": "careers-page"
   },
   {
     "name": "Transak",
@@ -471,9 +471,9 @@
     "name": "OrbitShift",
     "domain": "orbitshift.ai",
     "sector": "ai",
-    "ats": null,
-    "slug": null,
-    "method": "unresolved",
+    "ats": "unsupported:zoho",
+    "slug": "orbitshift",
+    "method": "careers-page",
     "board_platform": "zoho_recruit",
     "board_url": "https://orbitshift.zohorecruit.in/jobs/Careers"
   },
