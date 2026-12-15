@@ -1,6 +1,8 @@
-# New matches, 2026-12-14 17:46 UTC
+# New matches, 2026-12-15 13:35 UTC
 
-- **Sprinto** | Manager - Content Marketing | Bengaluru
-  https://jobs.lever.co/Sprinto/e3dba816-5c38-4b9c-80cf-4c52ea803589
-- **Sprinto** | Senior Marketing Operations Specialist | Bengaluru
-  https://jobs.lever.co/Sprinto/dac47af7-e54d-4f0d-ac5e-0694617f9146
+- **Razorpay** | Senior Product Marketing Manager | Bengaluru
+  https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762418005
+- **Swiggy** | Growth Manager 1 | Bengaluru, KA, in
+  https://jobs.smartrecruiters.com/swiggy/6000000001651960
+- **Swiggy** | Senior Executive – Growth Marketing Analytics | Bengaluru, in
+  https://jobs.smartrecruiters.com/swiggy/6000000001651837
