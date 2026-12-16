@@ -1,8 +1,6 @@
-# New matches, 2026-12-15 13:35 UTC
+# New matches, 2026-12-16 17:41 UTC
 
-- **Razorpay** | Senior Product Marketing Manager | Bengaluru
-  https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762418005
-- **Swiggy** | Growth Manager 1 | Bengaluru, KA, in
-  https://jobs.smartrecruiters.com/swiggy/6000000001651960
-- **Swiggy** | Senior Executive – Growth Marketing Analytics | Bengaluru, in
-  https://jobs.smartrecruiters.com/swiggy/6000000001651837
+- **CRED** | CRED store- growth and traffic | bengaluru
+  https://jobs.lever.co/cred/d35908c1-4a6f-409b-9312-75acb103d83d
+- **Sprinto** | Senior Content Writer | Bengaluru
+  https://jobs.lever.co/Sprinto/53769204-2028-4144-a293-7db0d0c88eba
