@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T23:38:56.876811+00:00",
+"updated": "2026-12-17T03:56:46.390605+00:00",
 "uids": [
 "ashby:Bounce:018c40be-f9eb-46ca-84fa-90de5bf9f97c",
 "ashby:Bounce:0ef5aac0-cd80-463e-9ea1-679c29d96552",
@@ -887,6 +887,7 @@
 "greenhouse:coinbase:8311341",
 "greenhouse:coinbase:8312623",
 "greenhouse:coinbase:8314298",
+"greenhouse:coinbase:8314303",
 "greenhouse:coinbase:8318555",
 "greenhouse:coinbase:8318557",
 "greenhouse:coinbase:8318599",
@@ -1071,6 +1072,7 @@
 "greenhouse:coinbase:8477646",
 "greenhouse:coinbase:8477722",
 "greenhouse:coinbase:8480111",
+"greenhouse:coinbase:8497265",
 "greenhouse:emergentlabsinc:4028982009",
 "greenhouse:emergentlabsinc:4028985009",
 "greenhouse:emergentlabsinc:4028986009",
@@ -1747,6 +1749,7 @@
 "lever:Zanskar:9c0c981b-02da-49c0-a4f3-883e744e56c3",
 "lever:Zanskar:a8b80fa9-b706-4ee8-a23b-a695646d77b3",
 "lever:Zanskar:ae8de96a-b655-4314-a841-47036a5bd4de",
+"lever:Zanskar:c43efb79-f5c3-4715-a6f4-8c225b18acba",
 "lever:Zanskar:ee539532-93ec-4100-9931-35794ff5e000",
 "lever:Zanskar:fa6e7e75-767f-402f-80de-f8b97b91b292",
 "lever:acceldata:040901c5-dbe2-4858-a893-b10b394ea2ae",
