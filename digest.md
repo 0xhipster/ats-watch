@@ -1,6 +1,4 @@
-# New matches, 2026-12-16 17:41 UTC
+# New matches, 2026-12-18 11:47 UTC
 
-- **CRED** | CRED store- growth and traffic | bengaluru
-  https://jobs.lever.co/cred/d35908c1-4a6f-409b-9312-75acb103d83d
-- **Sprinto** | Senior Content Writer | Bengaluru
-  https://jobs.lever.co/Sprinto/53769204-2028-4144-a293-7db0d0c88eba
+- **CRED** | influencer marketing | bengaluru
+  https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498
