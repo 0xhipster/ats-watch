@@ -1,4 +1,4 @@
-# New matches, 2026-12-18 11:47 UTC
+# New matches, 2026-12-21 16:28 UTC
 
-- **CRED** | influencer marketing | bengaluru
-  https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498
+- **Coinbase** | Growth Operations Manager, Partner Programs | Remote - USA
+  https://www.coinbase.com/careers/positions/8502459?gh_jid=8502459
