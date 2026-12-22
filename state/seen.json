@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T18:04:59.769565+00:00",
+"updated": "2026-12-22T23:24:28.652226+00:00",
 "uids": [
 "ashby:Bounce:018c40be-f9eb-46ca-84fa-90de5bf9f97c",
 "ashby:Bounce:0ef5aac0-cd80-463e-9ea1-679c29d96552",
@@ -1085,6 +1085,7 @@
 "greenhouse:coinbase:8477722",
 "greenhouse:coinbase:8480111",
 "greenhouse:coinbase:8485330",
+"greenhouse:coinbase:8496999",
 "greenhouse:coinbase:8497265",
 "greenhouse:coinbase:8498908",
 "greenhouse:coinbase:8499597",
@@ -1263,6 +1264,8 @@
 "greenhouse:nurix:8981697002",
 "greenhouse:nurix:8983741002",
 "greenhouse:nurix:8991879002",
+"greenhouse:nurix:8996105002",
+"greenhouse:nurix:8998028002",
 "greenhouse:phonepe:4353886003",
 "greenhouse:phonepe:6574130003",
 "greenhouse:phonepe:7594427003",
