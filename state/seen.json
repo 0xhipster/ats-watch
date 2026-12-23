@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T10:39:33.392466+00:00",
+"updated": "2026-12-23T17:40:33.700455+00:00",
 "uids": [
 "ashby:Bounce:018c40be-f9eb-46ca-84fa-90de5bf9f97c",
 "ashby:Bounce:0ef5aac0-cd80-463e-9ea1-679c29d96552",
@@ -1711,6 +1711,7 @@
 "lever:Sprinto:56d536c2-812c-49be-8421-6ad63c42a273",
 "lever:Sprinto:5b40eae5-a2e4-47f5-8cad-13d87d3db4b5",
 "lever:Sprinto:5ca7f8de-8ff6-4738-8ef7-c8308a3095fc",
+"lever:Sprinto:5dcbcb96-7e02-4182-9b30-a98003f80565",
 "lever:Sprinto:5e45ac8b-4f96-4c26-8c8a-7530a6021751",
 "lever:Sprinto:5e866b3b-5580-4f00-ad16-3bbf3beb0ea3",
 "lever:Sprinto:61e21cb7-5a22-41a6-8fb1-d195a3a544ea",
@@ -3367,6 +3368,10 @@
 "smartrecruiters:swiggy:6000000001671673",
 "smartrecruiters:swiggy:6000000001672095",
 "smartrecruiters:swiggy:6000000001672167",
+"smartrecruiters:swiggy:6000000001672388",
+"smartrecruiters:swiggy:6000000001672415",
+"smartrecruiters:swiggy:6000000001672583",
+"smartrecruiters:swiggy:6000000001672618",
 "smartrecruiters:turtlemint:743999777021127",
 "smartrecruiters:vegrow:743999763274453",
 "smartrecruiters:vegrow:743999763382411",
