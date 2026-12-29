@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T01:35:24.226539+00:00",
+"updated": "2026-12-29T08:57:10.859117+00:00",
 "uids": [
 "ashby:Bounce:018c40be-f9eb-46ca-84fa-90de5bf9f97c",
 "ashby:Bounce:0ef5aac0-cd80-463e-9ea1-679c29d96552",
@@ -1642,7 +1642,9 @@
 "greenhouse:razorpaysoftwareprivatelimited:4764692005",
 "greenhouse:razorpaysoftwareprivatelimited:4765352005",
 "greenhouse:razorpaysoftwareprivatelimited:4765710005",
+"greenhouse:razorpaysoftwareprivatelimited:4766159005",
 "greenhouse:razorpaysoftwareprivatelimited:4767128005",
+"greenhouse:razorpaysoftwareprivatelimited:4767141005",
 "greenhouse:razorpaysoftwareprivatelimited:4767143005",
 "greenhouse:slice:6576731",
 "greenhouse:slice:7228671",
@@ -1698,6 +1700,7 @@
 "greenhouse:slice:8402971",
 "greenhouse:slice:8414846",
 "lever:Sprinto:0c1dd527-2960-4377-96f9-353309cf6b85",
+"lever:Sprinto:0ec45613-0685-4d1c-9f1f-dc4f53fff229",
 "lever:Sprinto:118943b2-e5cb-4002-8cd9-d7e77061fe49",
 "lever:Sprinto:151dd41f-692b-4c2f-a599-f5301e53b84b",
 "lever:Sprinto:1880a0c2-4378-473e-9868-25710741dd28",
@@ -3401,6 +3404,7 @@
 "smartrecruiters:swiggy:6000000001674320",
 "smartrecruiters:swiggy:6000000001674358",
 "smartrecruiters:swiggy:6000000001674380",
+"smartrecruiters:swiggy:6000000001675003",
 "smartrecruiters:turtlemint:743999777021127",
 "smartrecruiters:vegrow:743999763274453",
 "smartrecruiters:vegrow:743999763382411",
